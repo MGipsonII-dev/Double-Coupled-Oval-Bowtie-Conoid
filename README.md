@@ -2,6 +2,8 @@
 **Author:** Marty Gipson  
 **Date:** December 3, 2026  
 
+[![DOI](https://zenodo.org/badge/github/1482372763.svg)](https://doi.org/10.5281/zenodo.24789688)
+
 **Series:** Part III — Eight-Variable Extension of the [Coupled Bowtie Conoid](https://doi.org/10.5281/zenodo.24786045)  
 
 ![The Oval Bowtie Conoid](Hero%20%E2%80%94%20Oval%20Bowtie%20Conoid.png)
@@ -73,3 +75,4 @@ https://github.com/MGipsonII-dev/Double-Coupled-Oval-Bowtie-Conoid/raw/main/Oval
 
 ## Citation
 > Gipson, M. (2026). *Oval Bowtie Conoid: An Eight-Variable Rational Hypersurface Unifying Oval, Circle, and Conoid* (v1.0.0).
+[![DOI](https://zenodo.org/badge/github/1482372763.svg)](https://doi.org/10.5281/zenodo.24789688)
