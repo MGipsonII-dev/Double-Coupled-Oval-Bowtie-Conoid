@@ -6,7 +6,7 @@
 
 **Series:** Part III — Eight-Variable Extension of the [Coupled Bowtie Conoid](https://doi.org/10.5281/zenodo.24786045)  
 
-![The Oval Bowtie Conoid](Hero%20%E2%80%94%20Oval%20Bowtie%20Conoid.png)
+![The Oval Bowtie Conoid](Hero%20%E2%80%94%20Circle-Pinched%20Conoid.png)
 
 ## Definition
 The **Oval Bowtie Conoid** (also known as the **Coupled Oval Bowtie Conoid**) is an eight-variable rational hypersurface defined by the equation:
@@ -28,7 +28,7 @@ whose fixed-$y$ sections are ellipsoids $x^2 / y^2 + z^2 + w^2 = R^2$, and whose
 ## Orthographic & Perspective Views
 Looking at the shape from every angle shows how one equation holds three geometries at once — an oval from the side, a circular pinch disk down the $x$-axis, and the Bowtie Conoid in the $w = 0$ cut:
 
-![The Oval Bowtie Conoid — every angle](Every%20angle%20%E2%80%94%20Oval%20Bowtie%20Conoid.png)
+![The Oval Bowtie Conoid — every angle](Three%20views%20%E2%80%94%20Circle-Pinched%20Conoid.png)
 
 ## Key Geometric Properties
 * **The Oval (Ellipsoid Sections at Fixed $y$):** Fixing $y$ turns the slice into a true 3D ellipsoid $x^2 / (y^2 R^2) + z^2 / R^2 + w^2 / R^2 = 1$. At $y = 2$ and $R^2 = 10$ it stretches along the $x$-axis to $\pm 6.32$ while $z$ and $w$ stay at $\pm 3.16$ — a 2:1 oval.
@@ -37,16 +37,16 @@ Looking at the shape from every angle shows how one equation holds three geometr
 * **The 4-Sphere Core:** Substituting the two rational ratios $p = x / y$ and $q = v / u$ collapses the eight coordinates into the standard equation of a 4-sphere in $(t, p, z, w, q, s)$ space.
 * **The Pinch ($\sigma$-Slicing):** Grouping the extra variables into $\sigma^2 = t^2 + s^2$ shrinks the effective radius to $a = \sqrt{R^2 - \sigma^2}$. As $\sigma$ goes from $0$ to $R$, the circular pinch rim $z^2 + w^2 = R^2 - \sigma^2$ closes smoothly until the entire slice collapses onto the $y$-axis line at $\sigma = R$.
 
-![The Oval Bowtie Conoid — ruled](Ruled%20%E2%80%94%20Oval%20Bowtie%20Conoid.png)
+![The Oval Bowtie Conoid — ruled](Ruled%20%E2%80%94%20Circle-Pinched%20Conoid.png)
 
 ## Dimensional Slicing & Scaling
 * **Sections at Fixed $y$:** As $y$ grows from $0.5$ to $3$, the ellipsoid stretches along the $x$-axis from $\pm 1.58$ to $\pm 9.49$ and flattens into a flat disk as $y \to 0$.
 
-![The whole shape — y slices](Whole%20shape%20%E2%80%94%20y%20slices.png)
+![The whole shape — y slices](Sections%20at%20fixed%20y.png)
 
 * **Scaling to $a = 10$:** Increasing $R^2$ from $10$ to $100$ expands the pinch circle to radius $10$ while preserving the exact oval, circle, and conoid geometry.
 
-![The Oval Bowtie Conoid — a = 10](a%20%3D%2010%20%E2%80%94%20Oval%20Bowtie%20Conoid.png)
+![The Oval Bowtie Conoid — a = 10](a%20%3D%2010%20%E2%80%94%20Circle-Pinched%20Conoid.png)
 
 ### Each Shape Alone — and All Together
 Each of the three shapes inside the one equation, with its dimensions, and all three at the same exact time:
