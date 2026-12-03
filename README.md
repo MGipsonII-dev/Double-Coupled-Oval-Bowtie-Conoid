@@ -11,7 +11,7 @@
 ## Definition
 The **Oval Bowtie Conoid** (also known as the **Coupled Oval Bowtie Conoid**) is an eight-variable rational hypersurface defined by the equation:
 
-$$t^2 + \frac{x^2}{y^2} + z^2 + w^2 + \frac{v^2}{u^2} + s^2 = R^2 \quad (y \neq 0, \; u \neq 0)$$
+$$t^2 + \frac{x^2}{y^2} + z^2 + w^2 + \frac{v^2}{u^2} + s^2 = R^2 \quad (y \neq 0, u \neq 0)$$
 
 Collapsing onto a 4-sphere core via two coupled slope ratios, its cross-sections unify three shapes in a single form — a 3D ellipsoid (oval) shell, a circular pinch rim, and the Bowtie Conoid:
 
